@@ -43,4 +43,4 @@ Hype adjectives with nothing behind them ("гайхалтай шийдэл", "д
 
 - Formal formulas and school-essay structure (see register-and-tone.md).
 - "Дүгнэж хэлэхэд" in an essay conclusion.
-- A connective now and then, "Мөн түүнчлэн" included. Translators advise using connectives in official text, because Mongolian has many and they help it flow (unread.today). The problem is a pile at the start of sentences: chatbots open sentences with "Мөн" 4.5× and "Иймд" 7× as often as human writers [өгөгдөл]. Keep about one per five sentences (ai-output.md A3).
+- A connective now and then, "Мөн түүнчлэн" included. Translators advise using connectives in official text, because Mongolian has many and they help it flow (unread.today). The problem is a pile at the start of sentences: chatbots open sentences with "Мөн" 4.5× and "Иймд" 7× as often as human writers [өгөгдөл]. Use the cluster as a prompt to reread the paragraph and keep the connectors that help carry the argument (ai-output.md A3).

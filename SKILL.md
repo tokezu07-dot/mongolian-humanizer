@@ -47,7 +47,7 @@ Make AI-written or translated Mongolian read as if a good Mongolian writer wrote
 
 **Chatbot text:**
 - lines to the requester ("Мэдээж. Иймэрхүү пост болно:", "Өөр хувилбар хэрэгтэй бол хэлээрэй"): remove
-- many sentences opening with Мөн, Иймд, Юуны өмнө: keep about one in five
+- repeated openings with Мөн, Иймд, Юуны өмнө: review the paragraph and keep connectors that clarify the relationship
 - unnamed experts, generic "-даг" truths: flag them, never invent the source or example
 - placeholders: keep them and list them
 
@@ -60,7 +60,7 @@ Test: would a Mongolian teacher mark it wrong? If not, leave it.
 ## Process
 
 1. Name the register and the source: translated, chatbot, or human.
-2. Read false-positives.md and the files for what you found (table below).
+2. Read false-positives.md and the files for what you found (table below). For university coursework that asks for natural, lightly conversational prose, apply the [university-writing profile](references/university-writing.md).
 3. Edit at the right level. **Light** (most texts): up to a third of the sentences have problems; fix only those. **Selective:** up to half. **Full:** more than half; re-say each paragraph from its meaning. Removing chatbot lines does not raise the level.
 4. Check: same meaning, no new facts, not colder, no labels on people. Fix anything that fails.
 
@@ -84,6 +84,7 @@ Test: would a Mongolian teacher mark it wrong? If not, leave it.
 | [references/translationese.md](references/translationese.md) | translated text |
 | [references/rhythm-and-grammar.md](references/rhythm-and-grammar.md) | endings, "нь", joining sentences |
 | [references/ai-output.md](references/ai-output.md) | chatbot text |
+| [references/university-writing.md](references/university-writing.md) | reflective university essays and empirical coursework reports |
 | [references/voice.md](references/voice.md) | dry or generic text |
 | [references/register-and-tone.md](references/register-and-tone.md) | formal, honorific, or unclear register |
 | [references/typography.md](references/typography.md) | emoji, bold, dashes |

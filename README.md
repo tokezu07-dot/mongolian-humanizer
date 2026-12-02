@@ -96,7 +96,9 @@ Rules and evidence: [SKILL.md](SKILL.md), [references/ai-output.md](references/a
 
 **Scripts** (optional, stdlib Python): `scripts/mn_markers.py` reports style hits and flags; `scripts/mn_compare.py ORIGINAL REWRITE` checks a rewrite for register drops, changed numbers, and blunt shortening.
 
-**Evals:** 36 cases in `tests/eval/cases.jsonl` with a deterministic scorer (`tests/eval/check_outputs.py`), and the same cases in `evals/` for `claude plugin eval . --judge-model sonnet`.
+For university coursework, see [the university-writing profile](references/university-writing.md) for connector choice, sentence rhythm, and examples for an essay and a report.
+
+**Evals:** 38 cases in `tests/eval/cases.jsonl` with a deterministic scorer (`tests/eval/check_outputs.py`), and a companion suite in `evals/` for `claude plugin eval . --judge-model sonnet`.
 
 ### Changelog
 
